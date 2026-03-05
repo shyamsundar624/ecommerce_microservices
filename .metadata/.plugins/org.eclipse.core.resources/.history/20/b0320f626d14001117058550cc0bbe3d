@@ -1,0 +1,7 @@
+package com.ecommerce.user.service.impl;
+
+import com.ecommerce.user.service.UserService;
+
+public class UserServiceImpl implements UserService{
+
+}

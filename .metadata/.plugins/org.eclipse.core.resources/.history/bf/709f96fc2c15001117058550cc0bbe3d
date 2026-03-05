@@ -1,0 +1,44 @@
+package com.ecommerce.user.service.impl;
+
+import org.springframework.beans.factory.annotation.Autowired;
+
+import com.ecommerce.user.dto.LoginRequestDto;
+import com.ecommerce.user.dto.UserCreateRequestDto;
+import com.ecommerce.user.dto.UserResponseDto;
+import com.ecommerce.user.entity.User;
+import com.ecommerce.user.repository.UserRepository;
+import com.ecommerce.user.service.UserService;
+
+public class UserServiceImpl implements UserService {
+
+	@Autowired
+	private UserRepository userRepo;
+
+	@Override
+	public UserResponseDto register(UserCreateRequestDto dto) {
+		if (userRepo.existByEmail(dto.getEmail())) {
+			throw new RuntimeException("Email already Exist");
+		}
+		
+		User user=new User();
+user.setEmail(dto.getEmail());
+user.setName(dto.getName());
+user.setPassword(dto.getPassword());
+User savedUser = userRepo.save(user);
+		
+		return new UserResponseDto();
+	}
+
+	@Override
+	public LoginRequestDto login(LoginRequestDto dto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public UserResponseDto getById(Long id) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

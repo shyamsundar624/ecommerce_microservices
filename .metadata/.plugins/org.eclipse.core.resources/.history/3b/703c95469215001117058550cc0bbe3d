@@ -1,0 +1,13 @@
+package com.ecommerce.product.service;
+
+import com.ecommerce.product.dto.CategoryDto;
+import com.ecommerce.product.entity.Category;
+
+public interface CategoryService {
+
+	CategoryDto createCategory(CategoryDto dto);
+	
+	CategoryDto updateCategory(Long id,CategoryDto dto);
+	
+	
+}

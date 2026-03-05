@@ -1,0 +1,19 @@
+package com.ecommerce.payment.dto;
+
+import java.math.BigDecimal;
+
+import com.ecommerce.payment.enums.PaymentMethod;
+import com.ecommerce.payment.enums.PaymentStatus;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
+
+public class RequestPayment {
+	private String orderId;
+	private BigDecimal amount;
+	private PaymentStatus paymentStatus;
+	private PaymentMethod paymnetMethod;
+	private String tansactionId;
+	private String gatewayPaymentId;
+}

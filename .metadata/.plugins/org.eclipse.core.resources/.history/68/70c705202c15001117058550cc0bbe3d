@@ -1,0 +1,15 @@
+package com.ecommerce.user.mapper;
+
+import org.springframework.security.crypto.password.PasswordEncoder;
+import org.springframework.stereotype.Component;
+
+@Component
+public class UserMapper {
+
+	private PasswordEncoder passwordEncoder;
+	public UserMapper(PasswordEncoder passwordEncoder) {
+		this.passwordEncoder=passwordEncoder;
+	}
+	
+	
+}

@@ -1,0 +1,5 @@
+package com.ecommerce.inventory.consumer;
+
+public class OrderEventCosumer {
+
+}

@@ -1,0 +1,10 @@
+package com.ecommerce.payment.dto;
+
+import com.ecommerce.payment.enums.PaymentStatus;
+
+import jakarta.validation.constraints.NotNull;
+
+public class PaymentStatusUpdateRequest {
+	@NotNull
+private PaymentStatus paymentStatus;
+}

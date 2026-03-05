@@ -1,0 +1,11 @@
+package com.ecommerce.user.dto;
+
+import jakarta.persistence.Column;
+
+public class UserCreateRequestDto {
+	private String name;
+	private String email;
+	private String password;
+	private String phone;
+	private String roles;
+}

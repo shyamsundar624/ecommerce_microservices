@@ -1,0 +1,33 @@
+package com.ecommerce.user.entity;
+
+import java.time.Instant;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.PostPersist;
+import jakarta.persistence.PrePersist;
+
+@Entity
+public class User {
+
+	private Long id;
+	private String name;
+	private String email;
+	private String password;
+	private String phone;
+	private String roles;
+	
+	private Instant createdAt;
+	private Instant updatedAt;
+
+	@PrePersist
+	public void prePersist() {
+		createdAt=Instant.now();
+		
+	}
+	
+	@PostPersist
+	public void preUpdate() {
+		updatedAt=Instant.now();
+	}
+
+}

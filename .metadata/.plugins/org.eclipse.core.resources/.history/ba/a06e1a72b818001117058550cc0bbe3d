@@ -1,0 +1,13 @@
+package com.ecommerce.payment.dto;
+
+import java.math.BigDecimal;
+
+import com.ecommerce.payment.enums.PaymentStatus;
+
+public class PaymentResponse {
+	private Long paymentId;
+	private String orderId;
+	private BigDecimal amount;
+	private PaymentStatus paymentStatus;
+	private String transactionId;
+}

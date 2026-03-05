@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;InventoryResponse.java&apos; to &apos;order-service/src/main/java/com.ecommerce.order.dto&apos;&#x0D;&#x0A;- Original project: &apos;inventory-service&apos;&#x0D;&#x0A;- Destination element: &apos;order-service/src/main/java/com.ecommerce.order.dto&apos;&#x0D;&#x0A;- Original element: &apos;com.ecommerce.inventory.dto.InventoryResponse.java&apos;" description="Copy compilation unit" destination="=order-service/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ecommerce.order.dto" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ecommerce.inventory.dto{InventoryResponse.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1772635837259" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,19 @@
+package com.ecommerce.order.entity;
+
+import java.math.BigDecimal;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="orders")
+public class Order {
+
+	private Long id;
+	private String orderNumber;
+	private String skuCode;
+
+	private Integer quantity;
+	private BigDecimal price;
+	private String orderStatus;
+}

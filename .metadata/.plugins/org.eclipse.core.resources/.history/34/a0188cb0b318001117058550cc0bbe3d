@@ -1,0 +1,18 @@
+package com.ecommerce.payment.entity;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+public class Payment {
+
+	private Long id;
+	private String orderId;
+	private BigDecimal amount;
+	private PaymentStatus paymentStatus;
+	private PaymentMethod paymnetMethod;
+	private String tansactionId;
+	private String gatewayPaymentId;
+	private LocalDateTime createdAt;
+	private LocalDateTime updatedAt;
+	 
+}

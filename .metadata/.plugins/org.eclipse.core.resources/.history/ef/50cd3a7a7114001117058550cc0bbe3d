@@ -1,0 +1,14 @@
+package com.ecommerce.user.util;
+
+import java.security.Key;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class JwtUtil {
+
+	private final Key key;
+	private final long jwtExpirationMs;
+	
+	
+}

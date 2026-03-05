@@ -1,0 +1,15 @@
+package com.ecommerce.user.dto;
+
+import jakarta.validation.constraints.Email;
+import jakarta.validation.constraints.NotBlank;
+
+public class UserCreateRequestDto {
+@NotBlank(message = "Name Required")
+	private String name;
+@Email(message = "Valid Email Required")
+@NotBlank(message = "Password Required")
+	private String email;
+	private String password;
+	private String phone;
+	private String roles;
+}

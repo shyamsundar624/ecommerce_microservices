@@ -1,0 +1,28 @@
+package com.ecommerce.user.dto;
+
+import java.time.Instant;
+
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Getter
+@Setter
+@AllArgsConstructor
+@NoArgsConstructor
+@Builder
+public class UserResponseDto {
+
+	private Long id;
+	private String name;
+	private String email;
+	private String password;
+	private String phone;
+	private String roles;
+	
+	private Instant createdAt;
+	private Instant updatedAt;
+
+}

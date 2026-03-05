@@ -1,0 +1,7 @@
+spring.application.name=user-service
+server.port=8081
+
+app.jwt.secret=aBHjrujfbsj@$#kmndjd12kkfnrkrnrkms45DNKNNC
+app.jwt.expiration=8640000
+
+eureka.client.service-url-defaultZone=http://localhost:8761/eureka

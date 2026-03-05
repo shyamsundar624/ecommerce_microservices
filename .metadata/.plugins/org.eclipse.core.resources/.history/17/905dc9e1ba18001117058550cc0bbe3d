@@ -1,0 +1,38 @@
+package com.ecommerce.payment.service;
+
+import org.springframework.stereotype.Service;
+
+import com.ecommerce.payment.dto.PaymentResponse;
+import com.ecommerce.payment.dto.PaymentStatusUpdateRequest;
+import com.ecommerce.payment.dto.RequestPayment;
+import com.ecommerce.payment.repository.PaymentRepository;
+
+import jakarta.transaction.Transactional;
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+@Transactional
+public class PaymentServiceImpl implements PaymentService{
+
+	private final PaymentRepository paymentRepo;
+	
+	@Override
+	public PaymentResponse createPayment(RequestPayment payment) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public PaymentResponse getPaymentByOrderId(String orderId) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+	@Override
+	public PaymentResponse updatePaymentStatus(Long paymentId, PaymentStatusUpdateRequest request) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

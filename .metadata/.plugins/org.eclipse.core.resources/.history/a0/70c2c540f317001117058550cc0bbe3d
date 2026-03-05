@@ -1,0 +1,9 @@
+package com.ecommerce.order.event;
+
+public class OrderPlacedEvent {
+
+	private String eventId;
+	private Long orderId;
+private String skuCode;
+private Integer quantity;
+}

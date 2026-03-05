@@ -1,0 +1,48 @@
+package com.ecommerce.payment.entity;
+
+import java.math.BigDecimal;
+import java.time.LocalDateTime;
+
+import org.springframework.stereotype.Indexed;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Index;
+import jakarta.persistence.PostPersist;
+import jakarta.persistence.PrePersist;
+import jakarta.persistence.Table;
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+@Entity
+@Table(name = "payments", indexes = { @Index(columnList = "orderId"), @Index(columnList = "tansactionId") })
+
+@AllArgsConstructor
+@NoArgsConstructor
+@Data
+public class Payment {
+	@Id
+	@GeneratedValue(strategy = GenerationType.IDENTITY)
+	private Long id;
+	private String orderId;
+	private BigDecimal amount;
+	private PaymentStatus paymentStatus;
+	private PaymentMethod paymnetMethod;
+	private String tansactionId;
+	private String gatewayPaymentId;
+	private LocalDateTime createdAt;
+	private LocalDateTime updatedAt;
+
+	@PrePersist
+	void Oncreate() {
+		this.createdAt = LocalDateTime.now();
+	}
+
+	@PostPersist
+	void onUpdate() {
+		this.updatedAt = LocalDateTime.now();
+	}
+}

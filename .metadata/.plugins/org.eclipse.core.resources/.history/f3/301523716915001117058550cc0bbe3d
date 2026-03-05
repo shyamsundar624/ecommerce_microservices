@@ -1,0 +1,26 @@
+package com.ecommerce.product.dto;
+
+import java.time.LocalDateTime;
+
+import com.ecommerce.product.entity.Category;
+
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.NotNull;
+import jakarta.validation.constraints.Positive;
+
+public class ProductDto {
+	private Long id;
+	private String name;
+	private String description;
+	@Positive(message = "Price must be Positive")
+	private double price;
+	private double discount;
+	@Min(value = 0,message = "Quantity must be 0 or more")
+	private int quantity;
+	private String brand;
+	private String imageUrl;
+	@NotNull(message = "Category Id is Required")
+	private Long categoryId;
+	private LocalDateTime createdAt;
+	private LocalDateTime updatedAt;
+}

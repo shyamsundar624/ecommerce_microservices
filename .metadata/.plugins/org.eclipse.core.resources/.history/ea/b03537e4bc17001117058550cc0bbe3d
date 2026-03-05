@@ -1,0 +1,9 @@
+package com.ecommerce.inventory.dto;
+
+import jakarta.persistence.Column;
+
+public class InventoryRequest {
+
+	private String skuCode;
+	private Integer quantity;
+}

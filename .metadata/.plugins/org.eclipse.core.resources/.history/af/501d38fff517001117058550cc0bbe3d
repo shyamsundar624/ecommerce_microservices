@@ -1,0 +1,11 @@
+package com.ecommerce.inventory.consumer;
+
+import org.springframework.stereotype.Service;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class OrderEventCosumer {
+
+}

@@ -1,0 +1,5 @@
+package com.ecommerce.user.dto;
+
+public class UserCreateRequestDto {
+
+}

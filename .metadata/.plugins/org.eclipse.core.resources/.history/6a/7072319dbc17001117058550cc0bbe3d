@@ -1,0 +1,14 @@
+package com.ecommerce.inventory.entity;
+
+import jakarta.persistence.Entity;
+import jakarta.persistence.Table;
+
+@Entity
+@Table(name="inventory")
+public class Inventory {
+
+	private Long id;
+	private String skoCode;
+	private Integer quantity;
+	
+}

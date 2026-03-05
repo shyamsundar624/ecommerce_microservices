@@ -1,0 +1,9 @@
+package com.ecommerce.user.dto;
+
+public class UserCreateRequestDto {
+	private String name;
+	private String email;
+	private String password;
+	private String phone;
+	private String roles;
+}

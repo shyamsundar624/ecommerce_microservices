@@ -1,0 +1,18 @@
+package com.ecommerce.product.service;
+
+import org.springframework.data.domain.Page;
+
+import com.ecommerce.product.dto.ProductDto;
+
+public interface ProductService {
+
+	ProductDto createProduct(ProductDto dto);
+
+	ProductDto updateProduct(Long id, ProductDto dto);
+
+	void deleteProduct(Long id);
+
+	ProductDto getProductById(Long id);
+
+	Page<ProductDto> getAllProduct(int page, int size, String sortBy, String sortDir);
+}

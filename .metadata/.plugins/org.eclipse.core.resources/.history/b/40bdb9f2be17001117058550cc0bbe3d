@@ -1,0 +1,16 @@
+package com.ecommerce.inventory.service;
+
+import org.springframework.stereotype.Service;
+
+import com.ecommerce.inventory.repository.InventoryRepository;
+
+import lombok.RequiredArgsConstructor;
+
+@Service
+@RequiredArgsConstructor
+public class InventoryService {
+
+	private final InventoryRepository inventoryRepo;
+	private
+	
+}
