@@ -1,7 +1,0 @@
-package com.ecommerce.inventory.dto;
-
-public class InventoryRequest {
-
-	private String skuCode;
-	private Integer quantity;
-}

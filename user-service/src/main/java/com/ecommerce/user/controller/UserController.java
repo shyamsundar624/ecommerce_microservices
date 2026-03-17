@@ -33,7 +33,7 @@ public class UserController {
 		return ResponseEntity.status(HttpStatus.CREATED).body(register);
 	}
 	
-	@GetMapping("/login")
+	@PostMapping("/login")
 	public ResponseEntity<LoginResponseDto> login(@Valid @RequestBody LoginRequestDto dto){
 		LoginResponseDto login = userService.login(dto);
 		return ResponseEntity.ok(login);

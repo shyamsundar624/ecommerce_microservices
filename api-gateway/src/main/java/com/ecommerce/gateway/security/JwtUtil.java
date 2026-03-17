@@ -1,7 +1,5 @@
 package com.ecommerce.gateway.security;
 
-import java.nio.file.attribute.AclEntryType;
-
 import javax.crypto.SecretKey;
 
 import org.springframework.beans.factory.annotation.Value;

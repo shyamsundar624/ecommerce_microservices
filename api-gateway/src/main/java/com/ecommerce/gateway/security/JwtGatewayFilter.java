@@ -11,7 +11,6 @@ import org.springframework.http.HttpHeaders;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.server.reactive.ServerHttpRequest;
 import org.springframework.stereotype.Component;
-import org.springframework.web.client.HttpClientErrorException.Unauthorized;
 import org.springframework.web.server.ServerWebExchange;
 
 import reactor.core.publisher.Mono;

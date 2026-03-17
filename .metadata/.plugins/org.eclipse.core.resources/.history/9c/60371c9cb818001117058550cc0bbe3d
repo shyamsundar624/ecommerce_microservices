@@ -1,7 +1,0 @@
-package com.ecommerce.payment.dto;
-
-import com.ecommerce.payment.enums.PaymentStatus;
-
-public class PaymentStatusUpdateRequest {
-private PaymentStatus paymentStatus;
-}

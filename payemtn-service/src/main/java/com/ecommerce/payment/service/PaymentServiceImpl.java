@@ -12,6 +12,7 @@ import com.ecommerce.payment.enums.PaymentMethod;
 import com.ecommerce.payment.enums.PaymentStatus;
 import com.ecommerce.payment.exception.PaymentNotFoundException;
 import com.ecommerce.payment.repository.PaymentRepository;
+import com.ecommerce.payment.util.TransactionGenerator;
 
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;

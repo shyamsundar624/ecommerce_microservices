@@ -1,8 +1,11 @@
 package com.ecommerce.product.mapper;
 
+import org.springframework.stereotype.Component;
+
 import com.ecommerce.product.dto.CategoryDto;
 import com.ecommerce.product.entity.Category;
 
+@Component
 public class CategoryMapper {
 
 	

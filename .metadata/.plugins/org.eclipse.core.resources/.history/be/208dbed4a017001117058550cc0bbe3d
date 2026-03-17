@@ -1,3 +1,0 @@
-spring.application.name=api-gateway
-app.jwt.secret=aBHjrujfbsj@$#kmndjd12kkfnrkrnrkms45DNKNNC
-app.jwt.expiration=8640000
